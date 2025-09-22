@@ -13,63 +13,63 @@
 <table>
   <tr>
     <td align="center" width="120">
-        <img src="./img/java.png" width="120" title="Java" alt="IBM"/>
+        <img src="./img/java.png" width="120" height="72" title="Java" alt="IBM"/>
         Java
     </td>
     <td align="center" width="120">
-        <img src="./img/spring-boot.png" width="120" title="Spring Boot" alt="IBM"/>
+        <img src="./img/spring-boot.png" width="120" height="72" title="Spring Boot" alt="IBM"/>
         Spring Boot
     </td>
     <td align="center" width="120">
-        <img src="./img/quarkus.png" width="120" title="Quarkus" alt="IBM"/>
+        <img src="./img/quarkus.png" width="120" height="72" title="Quarkus" alt="IBM"/>
         Quarkus
     </td>
   </tr>
   <tr>
     <td align="center" width="120">
-        <img src="./img/rust.png" width="120" title="Rust" alt="IBM"/>
+        <img src="./img/rust.png" width="120" height="72" title="Rust" alt="IBM"/>
         Rust
     </td>
     <td align="center" width="120">
-        <img src="./img/actix.png" width="120" title="Actix" alt="IBM"/>
+        <img src="./img/actix.png" width="120" height="72" title="Actix" alt="IBM"/>
         Actix
     </td>
   </tr>
   <tr>
     <td align="center" width="120">
-        <img src="./img/ts.png" width="120" title="Typescript" alt="IBM"/>
+        <img src="./img/ts.png" width="120" height="72" title="Typescript" alt="IBM"/>
         Typescript
     </td>
     <td align="center" width="120">
-        <img src="./img/hono.png" width="120" title="Hono" alt="IBM"/>
+        <img src="./img/hono.png" width="120" height="72" title="Hono" alt="IBM"/>
         Hono
     </td>
     <td align="center" width="120">
-        <img src="./img/fastify.png" width="120" title="Fastify" alt="IBM"/>
+        <img src="./img/fastify.png" width="120" height="72" title="Fastify" alt="IBM"/>
         Fastify
     </td>
   </tr>
   <tr>
     <td align="center" width="120">
-        <img src="./img/go.png" width="120" height="94" title="Go" alt="IBM"/>
+        <img src="./img/go.png" width="120" height="72" title="Go" alt="IBM"/>
         Go
     </td>
     <td align="center" width="120">
-        <img src="./img/gin.png" width="120" height="94" title="Gin" alt="IBM"/>
+        <img src="./img/gin.png" width="120" height="72" title="Gin" alt="IBM"/>
         Gin
     </td>
     <td align="center" width="120">
-        <img src="./img/echo.png" width="120" height="94" title="Echo" alt="IBM"/>
+        <img src="./img/echo.png" width="120" height="72" title="Echo" alt="IBM"/>
         Echo
     </td>
   </tr>
   <tr>
-    <td align="center" width="92">
-        <img src="./img/php.png" width="92" title="PHP" alt="IBM"/>
+    <td align="center" width="120">
+        <img src="./img/php.png" width="120" height="72" title="PHP" alt="IBM"/>
         PHP
     </td>
-    <td align="center" width="92">
-        <img src="./img/laravel.png" width="92" title="Laravel" alt="IBM"/>
+    <td align="center" width="120">
+        <img src="./img/laravel.png" width="120" height="72" title="Laravel" alt="IBM"/>
         Laravel
     </td>
   </tr>
